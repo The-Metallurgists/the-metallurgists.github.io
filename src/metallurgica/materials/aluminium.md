@@ -8,7 +8,7 @@ moh_scale: 2.75
 
 title: Metallurgica
 description: Aluminium
-image: https://metallurgists-of-create.github.io/assets/empty-icon-large.webp
+image: https://metallurgists.dev/assets/empty-icon-large.webp
 ---
 
 <!--@include: ./template.md-->

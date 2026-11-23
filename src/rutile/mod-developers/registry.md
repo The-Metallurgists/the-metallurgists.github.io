@@ -5,7 +5,7 @@ prev:
 
 title: Rutile
 description: Registering Your Objects
-image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
+image: https://metallurgists.dev/assets/rutile-icon-large.webp
 ---
 
 # Registering Your Objects

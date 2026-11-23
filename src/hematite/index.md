@@ -5,7 +5,7 @@ lastUpdated: false
 
 title: Hematite
 description: Our API for a naturally changing world.
-image: https://metallurgists-of-create.github.io/assets/empty-icon-large.webp
+image: https://metallurgists.dev/assets/empty-icon-large.webp
 
 hero:
   name: "Hematite"

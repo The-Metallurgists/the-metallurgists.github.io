@@ -7,7 +7,7 @@ next: false
 
 title: Chemica
 description: Getting Started
-image: https://metallurgists-of-create.github.io/assets/chemica-icon-large.webp
+image: https://metallurgists.dev/assets/chemica-icon-large.webp
 #next:
 #    text: Text
 #    link: /chemica/next

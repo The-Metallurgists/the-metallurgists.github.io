@@ -5,7 +5,7 @@ lastUpdated: false
 
 title: "Create: TFMG"
 description: Heavy Engineering & Oil For The Create Mod.
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 
 hero:
   name: "Create: TFMG"

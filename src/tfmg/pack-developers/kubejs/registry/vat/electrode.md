@@ -5,7 +5,7 @@ prev:
 
 title: "Create: TFMG"
 description: Registering Electrodes
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ---
 # Electrodes
 

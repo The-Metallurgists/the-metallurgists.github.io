@@ -5,7 +5,7 @@ lastUpdated: false
 
 title: Metallurgica
 description: "Realistic ore and mineral processing powered by Create: The Factory Must Grow."
-image: https://metallurgists-of-create.github.io/assets/empty-icon-large.webp
+image: https://metallurgists.dev/assets/empty-icon-large.webp
 
 hero:
   name: "Metallurgica"

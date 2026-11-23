@@ -10,7 +10,7 @@ next: false
 
 title: Metallurgica
 description: Getting Started
-image: https://metallurgists-of-create.github.io/assets/empty-icon-large.webp
+image: https://metallurgists.dev/assets/empty-icon-large.webp
 ---
 
 # Getting Started

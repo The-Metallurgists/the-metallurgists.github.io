@@ -5,7 +5,7 @@ prev:
 
 title: "Rutile"
 description: KubeJS Reference
-image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
+image: https://metallurgists.dev/assets/rutile-icon-large.webp
 ---
 
 # Reference

@@ -5,7 +5,7 @@ prev:
 
 title: "Create: TFMG"
 description: Engine and Cylinder Registration
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ---
 > [!INFO]
 > Due to how engine fuels and cylinders work, there are two parts to creating custom fuels

@@ -1,6 +1,6 @@
 # Metallurgists of Create Site
 
-<https://metallurgists-of-create.github.io/>
+<https://metallurgists.dev/>
 
 ## Development
 

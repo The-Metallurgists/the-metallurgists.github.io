@@ -30,7 +30,7 @@ export default defineConfig({
     },
 
     editLink: {
-      pattern: "https://github.com/Metallurgists-of-Create/metallurgists-of-create.github.io/blob/main/src/:path"
+      pattern: "https://github.com/Metallurgists-of-Create/metallurgists.dev/blob/main/src/:path"
     },
 
     nav: [
@@ -50,7 +50,7 @@ export default defineConfig({
   },
 
   sitemap: {
-    hostname: 'https://metallurgists-of-create.github.io'
+    hostname: 'https://metallurgists.dev'
   },
 
   async transformHead(context) {

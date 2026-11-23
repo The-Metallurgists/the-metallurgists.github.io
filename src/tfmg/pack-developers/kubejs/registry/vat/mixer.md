@@ -10,7 +10,7 @@ next:
 
 title: "Create: TFMG"
 description: Vat Operations and machine registration
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ---
 
 # Mixer Modes

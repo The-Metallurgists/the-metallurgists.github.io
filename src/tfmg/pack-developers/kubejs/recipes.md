@@ -7,7 +7,7 @@ next: false
 
 title: "Create: TFMG"
 description: KubeJS Recipes
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ---
 
 # KubeJS Recipes

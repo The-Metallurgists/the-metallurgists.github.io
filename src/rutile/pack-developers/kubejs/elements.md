@@ -9,7 +9,7 @@ next:
 
 title: "Rutile"
 description: KubeJS Elements
-image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
+image: https://metallurgists.dev/assets/rutile-icon-large.webp
 ---
 
 # Elements

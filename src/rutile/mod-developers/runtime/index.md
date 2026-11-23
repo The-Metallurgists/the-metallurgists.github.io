@@ -7,7 +7,7 @@ next: false
 
 title: Rutile
 description: Runtime Data and Asset Generation
-image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
+image: https://metallurgists.dev/assets/rutile-icon-large.webp
 ---
 
 # Runtime Data and Asset Generation

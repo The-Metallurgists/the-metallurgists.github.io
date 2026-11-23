@@ -5,7 +5,7 @@ lastUpdated: false
 
 title: Chemica
 description: Real-world chemistry and industrial processes.
-image: https://metallurgists-of-create.github.io/assets/chemica-icon-large.webp
+image: https://metallurgists.dev/assets/chemica-icon-large.webp
 
 hero:
   name: "Chemica"

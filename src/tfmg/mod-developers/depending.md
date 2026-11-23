@@ -13,7 +13,7 @@ next:
 
 title: "Create: TFMG"
 description: Depending on TFMG
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ---
 
 <!--@include: ./template.md-->

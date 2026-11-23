@@ -7,7 +7,7 @@ next: false
 
 title: "Create: TFMG"
 description: Fire Extinguisher Fuels
-image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ---
 
 # Fire Extinguisher Fuels

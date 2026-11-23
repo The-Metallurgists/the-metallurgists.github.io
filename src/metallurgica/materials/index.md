@@ -7,7 +7,7 @@ next: false
 
 title: Metallurgica
 description: Metallurgica's Materials
-image: https://metallurgists-of-create.github.io/assets/empty-icon-large.webp
+image: https://metallurgists.dev/assets/empty-icon-large.webp
 ---
 
 # Metallurgica's Materials
