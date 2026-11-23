@@ -13,7 +13,7 @@ next:
 
 title: Rutile
 description: Depending on Rutile
-image: https://metallurgists.dev/assets/rutile-icon-large.webp
+image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
 ---
 
 <!--@include: ./template.md-->
@@ -22,7 +22,7 @@ image: https://metallurgists.dev/assets/rutile-icon-large.webp
 ```groovy [build.gradle]
     repositories {
         maven {
-            name "Krystals Maven"
+            name "Metallurgists' Maven"
             url "https://maven.metallurgists.dev/releases" // Rutile
         }
         maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
@@ -36,7 +36,7 @@ image: https://metallurgists.dev/assets/rutile-icon-large.webp
 ```kotlin [build.gradle.kts]
     repositories {
         maven {
-            name = "Krystals Maven"
+            name = "Metallurgists' Maven"
             url = uri("https://maven.metallurgists.dev/releases") // Rutile
         }
         maven("https://maven.ithundxr.dev/snapshots") // Registrate

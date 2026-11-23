@@ -13,7 +13,7 @@ next:
 
 title: "Create: TFMG"
 description: Depending on TFMG
-image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
 ---
 
 <!--@include: ./template.md-->
@@ -22,7 +22,7 @@ image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 ```groovy [build.gradle]
 repositories {
     maven {
-        name "Krystals Maven"
+        name "Metallurgists' Maven"
         url "https://maven.metallurgists.dev/releases" // TFMG
     }
     maven { url = "https://maven.ryanhcode.dev/releases" } // Sable Companion
@@ -35,7 +35,7 @@ dependencies {
 ```kotlin [build.gradle.kts]
 repositories {
     maven {
-        name = "Krystals Maven"
+        name = "Metallurgists' Maven"
         url = uri("https://maven.metallurgists.dev/releases") // TFMG
     }
     maven("https://maven.ryanhcode.dev/releases") // Sable Companion

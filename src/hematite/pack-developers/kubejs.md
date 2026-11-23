@@ -9,7 +9,7 @@ next:
 
 title: Hematite
 description: KubeJS Integration
-image: https://metallurgists.dev/assets/empty-icon-large.webp
+image: https://metallurgists.dev/assets/hematite-icon-large.webp
 ---
 
 # KubeJS Integration
