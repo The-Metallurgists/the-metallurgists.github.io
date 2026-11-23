@@ -14,7 +14,7 @@ image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
 
 # Datapack Functionality
 
-For KubeJS, see [KubeJS Integration](/rutile/pack-developers/kubejs) (Not Yet Implemented)
+For KubeJS, see [KubeJS Integration](/rutile/pack-developers/kubejs)
 
 > [!NOTE]
 > When creating a datapack, it is good practice to have your own namespace to separate your changes to the changes a mod has made.

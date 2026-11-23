@@ -1,5 +1,3 @@
-import { DefaultTheme } from "vitepress";
-
 export default {
     '/rutile/': [
         {
@@ -36,7 +34,16 @@ export default {
                                 }
                             ]
                         },
-                        { text: 'KubeJS Integration', link: '/rutile/pack-developers/kubejs'}
+                        {
+                            text: 'KubeJS Integration',
+                            link: '/rutile/pack-developers/kubejs',
+                            collapsed: true,
+                            items: [
+                                { text: 'Elements', link: '/rutile/pack-developers/kubejs/elements' },
+                                { text: 'Compositions', link: '/rutile/pack-developers/kubejs/compositions' },
+                                { text: 'Reference', link: '/rutile/pack-developers/kubejs/reference' }
+                            ]
+                        }
                     ]
                 }
             ]
