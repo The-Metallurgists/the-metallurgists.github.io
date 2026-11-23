@@ -23,7 +23,7 @@ image: https://metallurgists.dev/assets/rutile-icon-large.webp
     repositories {
         maven {
             name "Krystals Maven"
-            url "https://krystalsmaven.oreostack.uk/releases" // Rutile
+            url "https://maven.metallurgists.dev/releases" // Rutile
         }
         maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
     }
@@ -37,7 +37,7 @@ image: https://metallurgists.dev/assets/rutile-icon-large.webp
     repositories {
         maven {
             name = "Krystals Maven"
-            url = uri("https://krystalsmaven.oreostack.uk/releases") // Rutile
+            url = uri("https://maven.metallurgists.dev/releases") // Rutile
         }
         maven("https://maven.ithundxr.dev/snapshots") // Registrate
     }

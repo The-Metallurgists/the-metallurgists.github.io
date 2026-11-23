@@ -23,7 +23,7 @@ image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
 repositories {
     maven {
         name "Krystals Maven"
-        url "https://krystalsmaven.oreostack.uk/releases" // TFMG
+        url "https://maven.metallurgists.dev/releases" // TFMG
     }
     maven { url = "https://maven.ryanhcode.dev/releases" } // Sable Companion
 }
@@ -36,7 +36,7 @@ dependencies {
 repositories {
     maven {
         name = "Krystals Maven"
-        url = uri("https://krystalsmaven.oreostack.uk/releases") // TFMG
+        url = uri("https://maven.metallurgists.dev/releases") // TFMG
     }
     maven("https://maven.ryanhcode.dev/releases") // Sable Companion
 }
