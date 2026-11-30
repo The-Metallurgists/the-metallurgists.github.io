@@ -18,7 +18,6 @@ The following are all Materials present in Metallurgica in alphabetical order.
 <details><summary>A</summary>
 
 - [Aluminium](aluminium)
-- [Andesite Alloy](andesite-alloy)
 - [Arsenic](arsenic)
 - [Arsenical Bronze](arsenical-bronze)
 </details>
@@ -86,6 +85,7 @@ The following are all Materials present in Metallurgica in alphabetical order.
 - [Magnetite](magnetite)
 - [Malachite](malachite)
 - [Manganese](manganese)
+- [Mechanical Alloy](mechanical-alloy)
 </details>
 <details><summary>N</summary>
 
