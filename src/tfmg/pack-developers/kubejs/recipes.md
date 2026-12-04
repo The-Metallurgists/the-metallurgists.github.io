@@ -169,8 +169,8 @@ vat([itemIngredient | fluidIngredient], [itemOutput | fluidOutput], machines[]?,
 ```
 
 **Limits**
-- Up to **4** item inputs, up to **1** fluid input
-- Up to **3** item outputs, up to **2** fluid outputs
+- Up to **4** item inputs, up to **4** fluid input
+- Up to **4** item outputs, up to **4** fluid outputs
 - At least one input and one output are required
 - Stacked item counts (e.g. `Item.of("some:item", 2)`) are **not allowed**. List the same
   item multiple times instead: `["some:item", "some:item"]`

@@ -307,8 +307,8 @@ To get to know ingredients, see [Ingredients Guide](/tfmg/pack-developers/datapa
 ## Chemical Vat
 Vat recipes are more complex than the previous types due to the many different requirements that can be specified.
 **Limits**
-- Up to **4** item inputs, up to **1** fluid input
-- Up to **3** item outputs, up to **2** fluid outputs
+- Up to **4** item inputs, up to **4** fluid input
+- Up to **4** item outputs, up to **4** fluid outputs
 
 > [!Important]
 > At least one input and one output are required
