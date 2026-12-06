@@ -15,9 +15,9 @@ head:
 Copyright (c) 2026 The Metallurgists. All Rights Reserved.
 
 ### Definitions
-- 'relevant/respective online forum': The software's issue tracker or the questions channel on The Metallurgists' Discord server.
+- 'relevant/respective online forum': The software's official issue tracker or the questions channel on The Metallurgists' Discord server.
 - 'the repository': The software's official GitHub repository.
-- 'code': Any file under `src/main/java`.
+- 'code': Any file under `src/main/java`/`src/main/resources/data`/`src/generated/resources/data`.
 - 'assets': Any file under `src/main/resources/assets`/`src/generated/resources/assets`, or the software's logo.
 - 'machine learning algorithms': including but not limited to artificial intelligence, natural language processing, or data mining.
 
