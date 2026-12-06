@@ -3,7 +3,7 @@ prev:
     text: Registering Mixers
     link: /tfmg/pack-developers/kubejs/registry/vat/mixer
 
-title: "Create: TFMG"
+title: "KubeJS TFMG"
 description: Registering Electrodes
 image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
 head:

@@ -3,7 +3,7 @@ prev:
     text: Engine Fuel Registration
     link: /tfmg/pack-developers/kubejs/registry/fuel/engine
 
-title: "Create: TFMG"
+title: "KubeJS TFMG"
 description: Flamethrower Fuels
 image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
 head:

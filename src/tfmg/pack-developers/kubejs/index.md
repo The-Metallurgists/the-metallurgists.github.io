@@ -7,8 +7,8 @@ next:
     text: Recipes
     link: /tfmg/pack-developers/kubejs/recipes
 
-title: "Create: TFMG"
-description: KubeJS Integration
+title: "KubeJS TFMG"
+description: KubeJS integration for Create TFMG
 image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
 head:
   - - link

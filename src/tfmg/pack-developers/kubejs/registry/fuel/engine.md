@@ -3,7 +3,7 @@ prev:
     text: KubeJS Integration
     link: /tfmg/pack-developers/kubejs/registry/vats
 
-title: "Create: TFMG"
+title: "KubeJS TFMG"
 description: Engine and Cylinder Registration
 image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
 head:

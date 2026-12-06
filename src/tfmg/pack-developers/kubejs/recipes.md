@@ -5,9 +5,9 @@ prev:
 
 next: false
 
-title: "Create: TFMG"
-description: KubeJS Recipes
-image: https://metallurgists.dev/assets/tfmgjs-ce-icon-large.webp
+title: "KubeJS TFMG"
+description: Recipes
+image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
 head:
   - - link
     - rel: icon

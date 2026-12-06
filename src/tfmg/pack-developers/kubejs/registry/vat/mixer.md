@@ -8,7 +8,7 @@ next:
     link: /tfmg/pack-developers/kubejs/registry/vat/electrode
 
 
-title: "Create: TFMG"
+title: "KubeJS TFMG"
 description: Vat Operations and machine registration
 image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
 head:
