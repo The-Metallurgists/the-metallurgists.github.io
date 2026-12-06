@@ -1,5 +1,5 @@
 ---
-tfmg_version: 1.3.1-community
+tfmg_version: 1.3.3a-community
 minecraft_version: 1.21.1
 next_minor_version: 1.4.0
 
