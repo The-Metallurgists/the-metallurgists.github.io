@@ -20,6 +20,8 @@ Copyright (c) 2026 The Metallurgists. All Rights Reserved.
 - 'code': Any file under `src/main/java`/`src/main/resources/data`/`src/generated/resources/data`.
 - 'assets': Any file under `src/main/resources/assets`/`src/generated/resources/assets`, or the software's logo.
 - 'machine learning algorithms': including but not limited to artificial intelligence, natural language processing, or data mining.
+- 'Contributing Guidelines': `CONTRIBUTING.md` file located in the root folder.
+- 'Agent Instructions': `AGENTS.md` file located in the root folder.
 
 ## You may
 
@@ -39,6 +41,12 @@ Copyright (c) 2026 The Metallurgists. All Rights Reserved.
 
 - Use this software for the purpose of training or improving machine learning algorithms.
 - Include this software in any dataset used for training or improving machine learning algorithms.
+- If permission is given to modify, fork, or distribute derivative works, develop modifications of this software with or with assistance from machine learning algorithms.
+- If permission is given to modify, fork, or distribute derivative works, redistribute modifications without also including the original Contributing Guidelines and Agent Instructions.
+
+## You must
+
+- If permission is given to modify, fork, or distribute derivative works, maintain an open source GitHub repository containing all code and assets relating to your modification of this software.
 
 ## Asking for permission
 
