@@ -10,6 +10,10 @@ next:
 title: Rutile
 description: Adding Flags
 image: https://metallurgists.dev/assets/rutile-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/rutile-icon-small.webp
 ---
 
 # Adding Flags

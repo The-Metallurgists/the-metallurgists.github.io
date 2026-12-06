@@ -24,4 +24,8 @@ features:
     details: "Our stance on AI."
     link: ./ai-stance
     linkText: Read More
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---

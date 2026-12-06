@@ -14,6 +14,10 @@ next:
 title: "Create: TFMG"
 description: Depending on TFMG
 image: https://metallurgists-of-create.github.io/assets/tfmg-ce-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmg-ce-icon-small.webp
 ---
 
 <!--@include: ./template.md-->
@@ -64,7 +68,7 @@ type of dependency should not be added if your mod is able to work in a producti
 #### Configuration
 
 Add the following dependency definition to your `neoforge.mods.toml` file,
-replacing `${modid}` with your mod's ID. This tells Forge that your mod depends on TFMG.
+replacing `${modid}` with your mod's ID. This tells NeoForge that your mod depends on TFMG.
 If TFMG is not present or is outdated, NeoForge will display an error screen explaining this to the user.
 
 ```toml-vue

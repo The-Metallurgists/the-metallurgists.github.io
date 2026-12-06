@@ -8,8 +8,8 @@ hero:
   name: "The Metallurgists"
   tagline: "Bringing realism to Minecraft. One mod at a time."
   image:
-    src: /assets/rutile-icon-large.webp
-    alt: Rutile Icon
+    src: /assets/empty-icon-large.webp
+    alt: Empty Icon
 
 features:
   - title: About Us
@@ -36,5 +36,9 @@ features:
     details: "Real-world chemistry and industrial processes."
     link: ./chemica
     linkText: Read More
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 

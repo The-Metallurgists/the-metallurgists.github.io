@@ -28,6 +28,10 @@ features:
     details: "How to modify TFMG for your modpack."
     link: ./pack-developers/datapack
     linkText: Read More
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmg-ce-icon-small.webp
 ---
 
 # About

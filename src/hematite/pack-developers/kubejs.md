@@ -10,6 +10,10 @@ next:
 title: Hematite
 description: KubeJS Integration
 image: https://metallurgists.dev/assets/hematite-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/hematite-icon-small.webp
 ---
 
 # KubeJS Integration

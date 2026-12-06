@@ -8,6 +8,10 @@ next: false
 title: "Who Are We?"
 description: "Who are The Metallurgists?"
 image: /assets/empty-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 
 # Who Are We?

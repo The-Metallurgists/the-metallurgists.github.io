@@ -8,6 +8,10 @@ next: false
 title: "Our Stance on AI"
 description: "Our stance on AI that carries across all our projects."
 image: /assets/empty-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 
 # Our Stance on AI

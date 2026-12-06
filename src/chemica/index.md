@@ -27,6 +27,10 @@ features:
 #    details: How to modify Hematite for your modpack.
 #    link: ./pack-developers/kubejs
 #    linkText: Read More
+head:
+  - - link
+    - rel: icon
+      href: /assets/chemica-icon-small.webp
 ---
 
 # About

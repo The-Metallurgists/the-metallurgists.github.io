@@ -5,7 +5,11 @@ next:
 
 title: "Create: TFMG"
 description: Vat Operation Registration
-image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmgjs-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmgjs-icon-small.webp
 ---
 
 # Vat Operations

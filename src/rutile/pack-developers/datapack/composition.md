@@ -8,6 +8,10 @@ next: false
 title: "Rutile"
 description: Compositions
 image: https://metallurgists.dev/assets/rutile-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/rutile-icon-small.webp
 ---
 
 # Compositions

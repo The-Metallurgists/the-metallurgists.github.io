@@ -14,6 +14,10 @@ next:
 title: Rutile
 description: Depending on Rutile
 image: https://metallurgists-of-create.github.io/assets/rutile-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/rutile-icon-small.webp
 ---
 
 <!--@include: ./template.md-->

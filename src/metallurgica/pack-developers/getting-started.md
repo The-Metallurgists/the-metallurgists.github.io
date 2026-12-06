@@ -11,6 +11,10 @@ next: false
 title: Metallurgica
 description: Getting Started
 image: https://metallurgists.dev/assets/empty-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 
 # Getting Started

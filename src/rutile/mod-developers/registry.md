@@ -6,6 +6,10 @@ prev:
 title: Rutile
 description: Registering Your Objects
 image: https://metallurgists.dev/assets/rutile-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/rutile-icon-small.webp
 ---
 
 # Registering Your Objects

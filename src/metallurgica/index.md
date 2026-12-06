@@ -31,6 +31,10 @@ features:
     details: "How to modify Metallurgica for your modpack."
     link: ./pack-developers/getting-started
     linkText: Read More
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 
 # About

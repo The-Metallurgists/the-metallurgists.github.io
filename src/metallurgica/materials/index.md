@@ -8,6 +8,10 @@ next: false
 title: Metallurgica
 description: Metallurgica's Materials
 image: https://metallurgists.dev/assets/empty-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 
 # Metallurgica's Materials

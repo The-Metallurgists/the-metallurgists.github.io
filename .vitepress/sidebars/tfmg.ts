@@ -20,7 +20,8 @@ export default {
                     collapsed: true,
                     items: [
                         { text: 'Depending', link: '/tfmg/mod-developers/depending' },
-                        { text: 'Registering Your Objects', link: '/tfmg/mod-developers/registry' }
+                        { text: 'Registering Your Objects', link: '/tfmg/mod-developers/registry' },
+                        { text: 'Data Providers', link: '/tfmg/mod-developers/datagen' }
                     ]
                 },
                 {

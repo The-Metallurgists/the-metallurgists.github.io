@@ -10,6 +10,10 @@ next:
 title: "Rutile"
 description: KubeJS Integration
 image: https://metallurgists.dev/assets/rutile-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/rutile-icon-small.webp
 ---
 
 # KubeJS Integration

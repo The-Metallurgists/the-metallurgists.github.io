@@ -8,6 +8,10 @@ next: false
 title: "Create: TFMG"
 description: Fire Extinguisher Fuels
 image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmg-ce-icon-small.webp
 ---
 
 # Fire Extinguisher Fuels

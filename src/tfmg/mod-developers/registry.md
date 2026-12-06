@@ -3,16 +3,22 @@ prev:
     text: Depending on TFMG
     link: /tfmg/mod-developers/depending
     
-next: false
+next:
+  text: Data Providers
+  link: /tfmg/mod-developers/datagen
 
 title: "Create: TFMG"
 description: Registering Your Objects
 image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmg-ce-icon-small.webp
 ---
 
 # Registering Your Objects
 
-The Community Edition of TFMG adds many new registries that you can use to add content that integrates with our systems.
+TFMG adds some registries that you can use to add content that integrates with our systems.
 
 ## Vat Operation
 Vat Operations is a simple registry. It holds identification for various VAT machines. 

@@ -7,7 +7,11 @@ next: false
 
 title: "Create: TFMG"
 description: KubeJS Registries
-image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
+image: https://metallurgists.dev/assets/tfmgjs-ce-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmgjs-icon-small.webp
 ---
 
 # KubeJS Registries

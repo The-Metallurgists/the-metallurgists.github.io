@@ -28,6 +28,10 @@ features:
     details: "How to modify Rutile for your modpack."
     link: ./pack-developers/datapack
     linkText: Read More
+head:
+  - - link
+    - rel: icon
+      href: /assets/rutile-icon-small.webp
 ---
 
 # About

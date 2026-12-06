@@ -8,6 +8,10 @@ next: false
 title: "Create: TFMG"
 description: Datapack Recipes
 image: https://metallurgists.dev/assets/tfmg-ce-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/tfmg-ce-icon-small.webp
 ---
 
 # Datapack Recipes

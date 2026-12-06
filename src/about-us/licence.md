@@ -5,6 +5,10 @@ next: false
 title: "Our License"
 description: "Our licence that carries across all our projects."
 image: /assets/empty-icon-large.webp
+head:
+  - - link
+    - rel: icon
+      href: /assets/empty-icon-small.webp
 ---
 ## Assets Licence (All Rights Reserved)
 
